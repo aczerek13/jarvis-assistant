@@ -1,6 +1,6 @@
 # J.A.R.V.I.S. - Local AI assistant (Marvel inspired)
 
-Personal AI assistant built with Python, working fully locally. It is relying on language model launched by Ollama.
+Personal AI assistant built with Python, working fully locally, powered by a language model via Ollama.
 This project is being developed step by step. Ultimately, it is intended to support voice control, system automation and also
 hardware integration (here ESP32).
 
@@ -29,8 +29,8 @@ hardware integration (here ESP32).
    ```
 2. Clone repository and open the project directory:
    ```bash
-   git clone https://github.com/YOUR_NICK/YOUR_REPO_NAME.git
-   cd YOUR_REPO_NAME
+   git clone https://github.com/aczerek13/jarvis-assistant.git
+   cd jarvis-assistant
    ```
 3. Create and activate the virtual environment (`venv`), then install dependencies:
    ```bash
